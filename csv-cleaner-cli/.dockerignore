@@ -1,0 +1,9 @@
+**/.venv/
+**/__pycache__/
+**/*.pyc
+*.pyc
+clean_data.csv
+.DS_Store
+.git/
+task.toml
+instruction.md

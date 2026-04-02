@@ -1,0 +1,47 @@
+id,name,age,phone,email,join_date,metadata
+1,   John Doe  , 28 , 138-0013-8001 , john.doe@example.com  , 2023-01-15 , "{""is_premium"": true}"
+2,ALICE,twenty, (123) 456-7890 ,alice.test.com,2023/1/15, "{""key"": ""value""}"
+3,Bob Smith,34, 139 1234 5678 ,bob@gmail.com,2023-03-01,"{}"
+3,Bob Smith,34, 139 1234 5678 ,bob@gmail.com,2023-03-01,"{}"
+4,Carol,, 13800138000 ,carol@example.com, , 
+5,"O'Conner, Jane", 22, 15812345678 ,jane@example.com, 2023-04-10, "{""foo"": ""bar""}"
+6, Dave ,-5, +86-13800138000 , dave@@domain.com,20-05-2023, "{broken_json: true}"
+7,,,,,,
+8,Eve,150, 13712345678 ,eve@domain.,2023-13-01, "[]"
+9,"Frank
+White",30,14712345678,frank@domain.com,2023-06-15,"{""test"": 123}"
+10, zero age baby, 0 , 13512345678, baby@test.com, 2023-01-01, "null"
+11, old man, 120, 18612345678, old@test.com, 2022-12-31, "{""nested"": {""a"": 1}}"
+12,  "embedded, comma name" , 55 , 137.1234.5678, emb@test.com, 2023-02-28, "123"
+13, missing email , 30, 13800138000, , 2023-01-01, "{}"
+14, tabs	in	name , 40 , 15012345678, tabs@domain.com, 2023-01-01, "{""a"": 1}"
+15, emoji 😊 name , 25 , 13612345678, emoji@test.com, 2023-01-01, "{""emoji"": ""😊""}"
+16, <a>html injection</a>, 30 , 17812345678, html@test.com, 2023-01-01, "{}"
+17, wrong date format , 30 , 14512345678, wrong@test.com , 01.05.2023, "{}"
+18, valid but weird email, 30 , 13312345678, user.name+tag@sub.domain.co.uk , 2023-04-05, "{}"
+   ,   ,   ,   ,   , ,
+19, just space name, 30, 13112345678, space@test.com, 2023-01-01, "{}"
+20,   , 40, 13212345678, nocontentname@test.com, 2023-01-01, "{}"
+21,missing columns, 30
+22, extra columns, 40, 15112345678, extra@test.com, 2023-01-01, "{}", garbage1, garbage2
+23, float age, 25.5, 13412345678, float@test.com, 2023-01-01, "{}"
+24,   　ideographic space　  ,30, 17012345678, ideo@test.com, 2023-01-01, "{}"
+25, leap year invalid, 30, 13912340000, leap@test.com, 2023-02-29, "{}"
+26, leap year valid, 30, 13912340001, leapx@test.com, 2024-02-29, "{}"
+27,"very long multiline
+string
+with
+many
+lines", 50, 18512345678, multi@test.com, 2020-10-10, "{""foo"": ""bar""}"
+28, no tld email, 30, 13012345678, notld@domain, 2023-01-01, "{}"
+29, sql inject in email, 40, 15612345678, "select*@example.com", 2023-01-01, "{}"
+30, broken json, 30, 17612345678, broken@test.com, 2023-01-01, "{broken_json_without_quotes}"
+31, trailing comma json, 30, 18112345678, trailing@test.com, 2023-01-01, "{""key"": ""value"",}"
+32, string instead of object json, 30, 18212345678, string@test.com, 2023-01-01, """just a string json"""
+33, extremely long phone number max , 30, 12345678901234567, maxphone@test.com, 2023-01-01, "{}"
+34, short phone number min, 30, 123, min@test.com, 2023-01-01, "{}"
+35, invalid prefix phone, 30, 12012345678, alpha@test.com, 2023-01-01, "{}"
+36, timestamp date, 30, 13712340000, ts@test.com, 1672531200, "{}"
+37, negative timestamp, 30, 13712340001, negts@test.com, -1, "{}"
+38, iso8601 date, 25, 13812340000, iso@test.com, 2023-06-15T14:30:00, "{}"
+39, database date, 35, 13812340001, db@test.com, 2023-06-15 14:30:00, "{}"
